@@ -1,10 +1,10 @@
-# Immich v3.4.2 in one container: the official server image (Debian 13) with
+# Immich v4.0.0 in one container: the official server image (Debian 13) with
 # the official machine-learning image's Python runtime copied in, PostgreSQL 17
 # with pgvector and VectorChord 0.4.3 (the version Immich's own compose file
 # uses), Valkey and nginx. Both Immich images are pinned by digest.
-FROM --platform=linux/amd64 ghcr.io/immich-app/immich-machine-learning:v3.4.2@sha256:739405742a79bd7447227c553bb62ed5491aa36acf00bc667af7f9c93b6fae91 AS ml
+FROM --platform=linux/amd64 ghcr.io/immich-app/immich-machine-learning:v4.0.0@sha256:bf48002b2d1a0e0a63fd4c9d9f43e554fc92c3f488bcf11952f3efe33fb5ca87 AS ml
 
-FROM --platform=linux/amd64 ghcr.io/immich-app/immich-server:v3.4.2@sha256:fc880c1bf665b4aab1e74c15e56ab871225989cd546536e6b77e771869af06bd
+FROM --platform=linux/amd64 ghcr.io/immich-app/immich-server:v4.0.0@sha256:88829492f94adbfd74200408039fb0be870ebeff1c374976a55a8bfdc7f90ed0
 
 ARG VCHORD_DEB=postgresql-17-vchord_0.4.3-1_amd64.deb
 ARG VCHORD_SHA256=a4776ac7b1def6d4f02370227a214be50ec36c84d0af3469070120667215f4ae
